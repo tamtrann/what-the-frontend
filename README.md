@@ -22,7 +22,9 @@ Open the local address printed by Vite. Select an experiment from the gallery. T
 
 <!-- projects:start -->
 
-No projects have been published yet.
+### Landing pages
+
+- **Pho Above The Clouds** · [Demo](https://tamtrann.github.io/what-the-frontend/#/landing-pages/pho-above-the-clouds) · [Source](./projects/landing-pages/pho-above-the-clouds) — An airline breakfast page: a menu card opens on its spine, the window shade lifts to sweep morning sun across a bowl of phở, and a loupe looks inside the bowl.
 
 <!-- projects:end -->
 
