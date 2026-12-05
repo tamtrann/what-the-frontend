@@ -27,6 +27,7 @@ Open the local address printed by Vite. Select an experiment from the gallery. T
 - **Pho Above The Clouds** · [Demo](https://tamtrann.github.io/what-the-frontend/#/landing-pages/pho-above-the-clouds) · [Source](./projects/landing-pages/pho-above-the-clouds) — An airline breakfast page: a menu card opens on its spine, the window shade lifts to sweep morning sun across a bowl of phở, and a loupe looks inside the bowl.
 - **Put It On The Scale** · [Demo](https://tamtrann.github.io/what-the-frontend/#/landing-pages/put-it-on-the-scale) · [Source](./projects/landing-pages/put-it-on-the-scale)
 - **Scallion Omelette** · [Demo](https://tamtrann.github.io/what-the-frontend/#/landing-pages/scallion-omelette) · [Source](./projects/landing-pages/scallion-omelette) — A home-style rice restaurant's landing page: the camera rises from one plate to the whole meal, and any dish lifts to show its ingredients under a loupe.
+- **Sign In To The Snow Globe** · [Demo](https://tamtrann.github.io/what-the-frontend/#/landing-pages/sign-in-to-the-snow-globe) · [Source](./projects/landing-pages/sign-in-to-the-snow-globe)
 - **Walls Down** · [Demo](https://tamtrann.github.io/what-the-frontend/#/landing-pages/walls-down) · [Source](./projects/landing-pages/walls-down)
 
 <!-- projects:end -->
