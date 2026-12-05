@@ -1,0 +1,424 @@
+{
+ "units": "1 unit = 9 cm (the dome radius); Blender Z-up positions convert to three.js with (x, z, -y)",
+ "palette": {
+  "Page": "#EEF2F5",
+  "Twilight": "#D3DBEA",
+  "Snow": "#F3F5F7",
+  "Ice": "#BCD0DE",
+  "Pine": "#2E6A55",
+  "PineLight": "#3F7F68",
+  "Cranberry": "#C2343F",
+  "Gold": "#F1B646",
+  "Walnut": "#8E5F3D",
+  "Log": "#B27B4E",
+  "Ink": "#1E2B38",
+  "Carrot": "#E8833A",
+  "Pane": "#5D6F86",
+  "Lamp": "#FFC977",
+  "Interior": "#7A5236"
+ },
+ "dome": {
+  "centre": [
+   0.0,
+   1.15,
+   -0.0
+  ],
+  "radius": 1.0,
+  "baseTop": 0.55,
+  "snow": 0.635
+ },
+ "restYaw": 14.0,
+ "positions": {
+  "snowman": [
+   -0.26,
+   0.635,
+   0.26
+  ],
+  "cabin": [
+   0.22,
+   0.635,
+   -0.15
+  ],
+  "tree": [
+   -0.39,
+   0.635,
+   -0.17
+  ],
+  "gift_a": [
+   0.4,
+   0.635,
+   0.36
+  ],
+  "gift_b": [
+   0.55,
+   0.635,
+   0.15
+  ]
+ },
+ "bulbs": [
+  [
+   0.224,
+   0.12,
+   -0.1533
+  ],
+  [
+   0.0384,
+   0.144,
+   -0.2477
+  ],
+  [
+   -0.1415,
+   0.168,
+   -0.1812
+  ],
+  [
+   -0.2083,
+   0.192,
+   -0.019
+  ],
+  [
+   -0.1409,
+   0.216,
+   0.125
+  ],
+  [
+   -0.0047,
+   0.24,
+   0.1676
+  ],
+  [
+   0.1042,
+   0.264,
+   0.1035
+  ],
+  [
+   0.1261,
+   0.288,
+   -0.0044
+  ],
+  [
+   0.0694,
+   0.312,
+   -0.0793
+  ],
+  [
+   -0.0209,
+   0.336,
+   -0.2136
+  ],
+  [
+   -0.1554,
+   0.36,
+   -0.1198
+  ],
+  [
+   -0.1755,
+   0.384,
+   0.0284
+  ],
+  [
+   -0.0892,
+   0.408,
+   0.1321
+  ],
+  [
+   0.0312,
+   0.432,
+   0.1375
+  ],
+  [
+   0.1057,
+   0.456,
+   0.0621
+  ],
+  [
+   0.0999,
+   0.48,
+   -0.0294
+  ],
+  [
+   0.0387,
+   0.504,
+   -0.0765
+  ],
+  [
+   -0.0536,
+   0.528,
+   -0.1475
+  ],
+  [
+   -0.131,
+   0.552,
+   -0.0562
+  ],
+  [
+   -0.1175,
+   0.576,
+   0.0513
+  ],
+  [
+   -0.0382,
+   0.6,
+   0.1072
+  ],
+  [
+   0.0454,
+   0.624,
+   0.0885
+  ],
+  [
+   0.0818,
+   0.648,
+   0.0235
+  ],
+  [
+   0.0607,
+   0.672,
+   -0.0362
+  ],
+  [
+   0.0121,
+   0.696,
+   -0.055
+  ],
+  [
+   -0.0237,
+   0.72,
+   -0.0346
+  ]
+ ],
+ "eave": [
+  [
+   -0.1229,
+   0.8687,
+   0.0157
+  ],
+  [
+   -0.0825,
+   0.8584,
+   0.0336
+  ],
+  [
+   -0.0422,
+   0.8687,
+   0.0516
+  ],
+  [
+   0.0499,
+   0.8687,
+   0.0926
+  ],
+  [
+   0.1017,
+   0.8584,
+   0.1157
+  ],
+  [
+   0.1535,
+   0.8687,
+   0.1387
+  ],
+  [
+   0.2456,
+   0.8687,
+   0.1797
+  ],
+  [
+   0.2859,
+   0.8584,
+   0.1977
+  ],
+  [
+   0.3263,
+   0.8687,
+   0.2157
+  ]
+ ],
+ "lanterns": [
+  [
+   0.08,
+   0.843,
+   0.15
+  ],
+  [
+   0.33,
+   0.843,
+   0.22
+  ]
+ ],
+ "chimney": [
+  0.3794,
+  1.2576,
+  -0.1885
+ ],
+ "track": {
+  "radius": 0.76,
+  "y": 0.611
+ },
+ "lamp": [
+  0.2281,
+  0.79,
+  -0.1683
+ ],
+ "cameras": {
+  "opening-desktop": {
+   "az": -12,
+   "el": 22,
+   "dist": 5.7,
+   "target": [
+    0,
+    0,
+    1.08
+   ],
+   "fov": 28,
+   "shift": [
+    0.18,
+    0.0
+   ]
+  },
+  "opening-phone": {
+   "az": -12,
+   "el": 24,
+   "dist": 10.4,
+   "target": [
+    0,
+    0,
+    1.08
+   ],
+   "fov": 30,
+   "shift": [
+    0.0,
+    -0.25
+   ]
+  },
+  "reveal-close-desktop": {
+   "az": -8,
+   "el": 12,
+   "dist": 2.75,
+   "target": [
+    0.02,
+    0.0,
+    1.02
+   ],
+   "fov": 30,
+   "shift": [
+    0.12,
+    0.0
+   ]
+  },
+  "reveal-close-phone": {
+   "az": -8,
+   "el": 14,
+   "dist": 4.6,
+   "target": [
+    0.0,
+    0.0,
+    1.05
+   ],
+   "fov": 34,
+   "shift": [
+    0.0,
+    -0.24
+   ]
+  }
+ },
+ "tris": {
+  "ArmL": 440,
+  "ArmR": 440,
+  "Base": 3500,
+  "BulbsGold": 1100,
+  "BulbsRed": 1100,
+  "Buttons": 448,
+  "Cane0Red": 1084,
+  "Cane0White": 1084,
+  "Cane1Red": 1084,
+  "Cane1White": 1084,
+  "Carrot": 76,
+  "Chimney": 188,
+  "ChimneySnow": 600,
+  "Door": 188,
+  "DoorKnob": 120,
+  "EaveBulbs": 900,
+  "EaveWire": 432,
+  "Face": 1048,
+  "FloorBauble0": 572,
+  "FloorBauble1": 572,
+  "FloorBauble2": 572,
+  "FloorGift0": 188,
+  "FloorGift0Ribbon": 472,
+  "FloorGift1": 188,
+  "FloorGift1Ribbon": 472,
+  "FloorGift2": 188,
+  "FloorGift2Ribbon": 472,
+  "FloorGift3": 188,
+  "FloorGift3Ribbon": 472,
+  "FloorGift4": 188,
+  "FloorGift4Ribbon": 472,
+  "Gables": 160,
+  "Garland": 3400,
+  "GarlandBaublesCranberry": 1100,
+  "GarlandBaublesGold": 1100,
+  "GarlandBaublesLip": 1100,
+  "GarlandBow": 900,
+  "GiftA": 188,
+  "GiftABow": 720,
+  "GiftARibbon": 216,
+  "GiftB": 188,
+  "GiftBBow": 720,
+  "GiftBRibbon": 216,
+  "GlassLip": 1200,
+  "Ground": 6050,
+  "Hat": 2600,
+  "Head": 1600,
+  "Icicles": 308,
+  "Interior": 10,
+  "LampPost0Cap": 12,
+  "LampPost0Lantern": 12,
+  "LampPost0Red": 720,
+  "LampPost0White": 676,
+  "LampPost1Cap": 12,
+  "LampPost1Lantern": 12,
+  "LampPost1Red": 720,
+  "LampPost1White": 676,
+  "LocoBody": 884,
+  "LocoDark": 480,
+  "LocoLamp": 120,
+  "LocoTrim": 632,
+  "LocoWindows": 12,
+  "Logs": 4484,
+  "MittenL": 900,
+  "MittenR": 900,
+  "Pompom": 900,
+  "Rails": 1600,
+  "Reindeer0Accent": 80,
+  "Reindeer0Dark": 536,
+  "Reindeer0Fur": 1300,
+  "Reindeer1Accent": 120,
+  "Reindeer1Dark": 496,
+  "Reindeer1Fur": 1114,
+  "RoofBack": 188,
+  "RoofFront": 188,
+  "RoofSnow": 4202,
+  "Scarf": 1200,
+  "Sleepers": 1100,
+  "Snowman": 1600,
+  "Star": 476,
+  "TrackBed": 3762,
+  "TreeSnow": 3000,
+  "TreeTiers": 1100,
+  "Trunk": 444,
+  "WagonBody": 108,
+  "WagonGift": 188,
+  "WagonGold": 36,
+  "WagonWheels": 240,
+  "WindowFrontFrame": 648,
+  "WindowFrontPane": 12,
+  "WindowSideFrame": 648,
+  "WindowSidePane": 12,
+  "Wreath": 700,
+  "WreathBow": 392
+ },
+ "files": {
+  "village.glb": 1056908
+ }
+}

@@ -1,0 +1,461 @@
+.nl-page {
+  --nl-snow: #eef2f5;
+  --nl-dusk: #d3dbea;
+  --nl-twilight: 0;
+  --nl-ink: #1e2b38;
+  --nl-muted: #5b6b7a;
+  --nl-pine: #2e6a55;
+  --nl-pine-deep: #24564a;
+  --nl-cranberry: #c2343f;
+  --nl-gold: #f1b646;
+  --nl-ice: #bcd0de;
+  --nl-card: rgb(255 255 255 / 0.9);
+  position: relative;
+  min-height: 100svh;
+  height: 100svh;
+  overflow: hidden;
+  color: var(--nl-ink);
+  background: color-mix(in srgb, var(--nl-snow), var(--nl-dusk) calc(var(--nl-twilight) * 100%));
+  font-family: 'Instrument Sans Variable', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.nl-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.nl-top {
+  position: absolute;
+  inset: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 40px;
+  z-index: 2;
+}
+
+/* The wordmark sits on a pill like the help link, so it reads on any page colour and over the garland. */
+.nl-brand {
+  padding: 7px 14px 7px 10px;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.82);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Unbounded Variable', system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: -0.01em;
+}
+
+.nl-mark {
+  width: 26px;
+  height: 26px;
+  color: var(--nl-pine);
+}
+
+.nl-help {
+  color: var(--nl-ink);
+  font-weight: 500;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.82);
+}
+
+.nl-card {
+  position: absolute;
+  z-index: 2;
+  right: 72px;
+  top: 50%;
+  translate: 0 -50%;
+  width: 440px;
+  padding: 36px 36px 28px;
+  border-radius: 28px;
+  background: var(--nl-card);
+  box-shadow: 0 1px 0 rgb(255 255 255 / 0.9) inset, 0 24px 60px -28px rgb(30 43 56 / 0.35), 0 2px 6px rgb(30 43 56 / 0.06);
+  backdrop-filter: blur(10px);
+}
+
+.nl-heading {
+  margin: 0 0 8px;
+  font-family: 'Unbounded Variable', system-ui, sans-serif;
+  font-weight: 560;
+  font-size: 30px;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.nl-lede {
+  margin: 0 0 24px;
+  color: var(--nl-muted);
+}
+
+.nl-field {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 14px;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.nl-field input,
+.nl-password {
+  width: 100%;
+  box-sizing: border-box;
+  height: 52px;
+  border-radius: 14px;
+  border: 1.5px solid #d5dee6;
+  background: #fff;
+  font: inherit;
+  font-size: 18px;
+  font-weight: 450;
+  color: var(--nl-ink);
+}
+
+.nl-field input {
+  padding: 0 16px;
+  outline: none;
+}
+
+.nl-field input:focus-visible,
+.nl-password:focus-within {
+  border-color: var(--nl-pine);
+  box-shadow: 0 0 0 4px rgb(46 106 85 / 0.14);
+}
+
+.nl-password {
+  display: flex;
+  align-items: center;
+  padding-right: 6px;
+}
+
+/* The page's own Show button replaces Edge's built-in reveal eye. */
+.nl-password input::-ms-reveal {
+  display: none;
+}
+
+.nl-password input {
+  height: 100%;
+  border: 0;
+  background: transparent;
+  box-shadow: none !important;
+}
+
+.nl-show {
+  flex: none;
+  height: 38px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 10px;
+  background: #eef3f1;
+  color: var(--nl-pine-deep);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nl-field[data-error] .nl-password {
+  border-color: var(--nl-cranberry);
+}
+
+.nl-error {
+  margin: -4px 0 12px;
+  color: var(--nl-cranberry);
+  font-size: 14px;
+}
+
+.nl-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 4px 0 20px;
+  font-size: 14px;
+}
+
+.nl-row a {
+  color: var(--nl-pine-deep);
+  font-weight: 500;
+}
+
+.nl-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nl-check input {
+  accent-color: var(--nl-pine);
+  width: 16px;
+  height: 16px;
+}
+
+.nl-button {
+  width: 100%;
+  height: 54px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--nl-pine);
+  color: #fff;
+  font: inherit;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nl-button {
+  transition: background-color 0.4s ease, color 0.4s ease, scale 0.12s ease;
+}
+
+.nl-button:active:not(:disabled) {
+  scale: 0.97;
+}
+
+.nl-button:disabled {
+  cursor: default;
+}
+
+/* Signed in: the button lights up lantern gold with the tree. */
+.nl-button[data-gold] {
+  background: var(--nl-gold);
+  color: var(--nl-ink);
+}
+
+/* The door's warm light reaches the card's edge as it opens. */
+.nl-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(120% 70% at 0% 70%, rgb(255 201 119 / calc(var(--nl-door, 0) * 0.32)), transparent 60%);
+}
+
+.nl-card > * {
+  position: relative;
+}
+
+.nl-link {
+  display: block;
+  margin: 14px auto 0;
+  border: 0;
+  background: none;
+  color: var(--nl-muted);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.nl-name {
+  color: var(--nl-cranberry);
+}
+
+.nl-chip {
+  display: inline-block;
+  margin: 4px 0 18px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #eef3f1;
+  color: var(--nl-pine-deep);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.nl-gifts {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.nl-gifts li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto auto;
+  column-gap: 12px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid #e3e9ee;
+}
+
+.nl-gift-to {
+  font-weight: 600;
+}
+
+.nl-gift-what {
+  grid-row: 2;
+  color: var(--nl-muted);
+  font-size: 14px;
+}
+
+.nl-gift-status {
+  grid-row: 1 / span 2;
+  grid-column: 2;
+  align-self: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--nl-muted);
+}
+
+.nl-gift-status[data-done] {
+  color: var(--nl-pine);
+}
+
+.nl-progress {
+  height: 8px;
+  border-radius: 999px;
+  background: #e4ebf0;
+  overflow: hidden;
+}
+
+.nl-progress span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: repeating-linear-gradient(-45deg, var(--nl-cranberry) 0 8px, #d9545e 8px 16px);
+}
+
+.nl-progress-label {
+  margin: 6px 0 18px;
+  color: var(--nl-muted);
+  font-size: 14px;
+}
+
+/* The credit sits on a soft plate, so it stays readable over the floor props when the camera leans in. */
+.nl-credit {
+  position: absolute;
+  z-index: 2;
+  right: 64px;
+  bottom: 14px;
+  width: 440px;
+  margin: 0;
+  padding: 6px 8px;
+  border-radius: 10px;
+  background: rgb(255 255 255 / 0.7);
+  color: var(--nl-muted);
+  font-size: 13px;
+}
+
+@media (max-width: 759px), (max-aspect-ratio: 4 / 5) {
+  .nl-top {
+    padding: 16px;
+  }
+
+  /* The garland runs behind the header on phones: the wordmark gets the same pill as the help link. */
+  .nl-brand {
+    font-size: 16px;
+    padding: 6px 12px 6px 8px;
+    border-radius: 999px;
+    background: rgb(255 255 255 / 0.72);
+  }
+
+  .nl-help {
+    background: rgb(255 255 255 / 0.72);
+  }
+
+  .nl-card {
+    right: 16px;
+    left: 16px;
+    top: auto;
+    bottom: 44px;
+    translate: none;
+    width: auto;
+    padding: 22px 20px 16px;
+    border-radius: 24px;
+  }
+
+  .nl-heading {
+    font-size: 24px;
+  }
+
+  .nl-lede {
+    display: none;
+  }
+
+  .nl-field input,
+  .nl-password {
+    height: 48px;
+  }
+
+  .nl-field {
+    margin-bottom: 10px;
+  }
+
+  .nl-row {
+    margin-bottom: 14px;
+  }
+
+  .nl-button {
+    height: 52px;
+  }
+
+  /* Welcome on phones: one line per gift, so the lit village keeps the top half. */
+  .nl-welcome .nl-heading {
+    font-size: 22px;
+  }
+
+  .nl-chip {
+    margin: 2px 0 12px;
+  }
+
+  .nl-gifts {
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+
+  .nl-gifts li {
+    grid-template-rows: auto;
+    padding: 8px 12px;
+  }
+
+  .nl-gift-what {
+    display: none;
+  }
+
+  .nl-gift-status {
+    grid-row: 1;
+  }
+
+  .nl-progress-label {
+    margin: 4px 0 12px;
+    font-size: 13px;
+  }
+
+  .nl-link {
+    margin-top: 10px;
+  }
+
+  /* With the keyboard open, the card keeps only the fields and the button above it. */
+  .nl-page[data-keyboard] .nl-card {
+    bottom: 8px;
+    padding: 14px 16px 12px;
+  }
+
+  .nl-page[data-keyboard] :is(.nl-form .nl-heading, .nl-lede, .nl-row, .nl-form .nl-link) {
+    display: none;
+  }
+
+  .nl-page[data-keyboard] .nl-credit,
+  .nl-page[data-keyboard] .nl-help {
+    display: none;
+  }
+
+  .nl-credit {
+    left: 16px;
+    right: 16px;
+    width: auto;
+    bottom: 12px;
+    font-size: 11px;
+  }
+}
